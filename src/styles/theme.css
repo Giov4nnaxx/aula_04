@@ -1,0 +1,12 @@
+:root {
+  --alta: #27ae60;
+  --baixa: #e74c3c;
+  --fundo-card: #f4f7f6;
+  --fundo-app: #22002bf8;
+  --texto-principal: #000000;
+  --texto-secundario: #b3b3b3;
+}
+
+h1{
+    --titulo: #ffffff;
+}

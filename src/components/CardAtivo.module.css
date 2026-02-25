@@ -1,0 +1,22 @@
+.card {
+  background-color: var(--fundo-card);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  text-align: left;
+
+  box-shadow: 0 10px 30px rgba(222, 55, 255, 0.5);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.7);
+}
+
+.titulo {
+  font-weight: bold;
+  margin-bottom: 12px;
+  font-size: 18px;
+}
